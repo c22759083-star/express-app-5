@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+*.egg-info/
+__pycache__/
+*.pyc
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+postgres_data/
+*.sql.backup
+*.dump
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
